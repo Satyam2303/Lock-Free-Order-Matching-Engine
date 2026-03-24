@@ -1,0 +1,9 @@
+build/
+build-release/
+perf.data
+perf.data.old
+*.o
+*.obj
+*.so
+*.a
+*.out
